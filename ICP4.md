@@ -1,0 +1,46 @@
+**Name :** Rupesh Sai Ram Doddala
+
+**Class Id:** 10
+
+
+**ICP-4**
+
+1.)Implementing Naïve Bayes method using scikit-learn libraryUse iris dataset available in https://umkc.box.com/s/pm3cebmhxpnczi6h87k2lwwiwdvtxyk8Use cross validation to create training and testing partEvaluate the model on testing part?
+
+Objective:- To Implement Naïve Bayes method using scikit-learn library Use iris dataset
+
+Approach:- Here we are using the Naive Bayes method method on given iris dataset .i.e we are implementing P(A|B) = (P(B|A)*P(A)) / P(B) algorithm to determine the accuracy of the test data.
+
+Workflow:- 
+
+![SS1](https://github.com/RupeshDoddala/Python/blob/master/ICP4/Screenshot%20(121).png)
+
+Conclusion:- Hence the train accuracy is approximately 0.5 and test accuracy is approximately 0.93.
+
+2.) Implement linear SVM method using scikit libraryUse the same dataset above Which algorithm you got better accuracy? Can you justify why?
+
+Objective:- To implement linear SVM method using scikit library using the same data set and to determine which algorithm is accurate.
+
+Approach:- Here we are using the SVM method on given iris dataset .i.e we are drawing an linear line between the two classes such that there is a maximum perpendicular distance from the linear line between two classes using SVM method and then classifiying the test data and then we determine the accuracy of the test data.
+
+Workflow:-
+
+![SS2](https://github.com/RupeshDoddala/Python/blob/master/ICP4/Screenshot%20(120).png)
+
+
+
+Conclusion:- Hence using SVM the train accuracy is 0.59 and test accuracy is 0.9
+
+3.) use the SVM with RBF kernel on the same dataset. How the result changed?
+
+Objective:- To implement linear SVM with RBF method using scikit library using the same data set and to determine which algorithm is accurate.
+
+**Approach:-**Here we are using the SVM method with RBF(Radial Basis Function) on given iris dataset .i.e we are using Gaussian RBF Kernel method between the two classes using SVM with RBF method and then classifiying the test data and then we determine the accuracy of the test data.
+
+Workflow:-
+
+![SS3](https://github.com/RupeshDoddala/Python/blob/master/ICP4/Screenshot%20(119).png)
+
+
+
+Conclusion:- Here using the SVM using RBF method we are getting train accuracy as 0.903 approximately and test accuracy as 0.96 approx.
